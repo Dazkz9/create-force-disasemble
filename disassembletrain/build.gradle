@@ -39,7 +39,7 @@ neoForge {
 
 dependencies {
     // Create est seulement necessaire pour compiler. Il faut le mettre dans le dossier mods pour jouer.
-    compileOnly("com.simibubi.create:create-1.21.1:6.0.11-346:slim") { transitive = false }
+    compileOnly("com.simibubi.create:create-1.21.1:6.0.11-346") { transitive = false }
         compileOnly("net.createmod.ponder:Ponder-NeoForge-1.21.1:1.0.69")
     compileOnly("dev.engine-room.flywheel:flywheel-neoforge-api-1.21.1:1.0.7")
 }
